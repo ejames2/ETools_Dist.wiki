@@ -2,5 +2,5 @@ Welcome to the ETools wiki!
 
 Table of Contents
 
-* Installation
+* [Installation](Installation)
 * [Setup](Setup)
