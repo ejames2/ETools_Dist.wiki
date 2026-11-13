@@ -21,6 +21,9 @@ The steps I take when surveying a location:
 6. Search for and mark any deposits you are interested in.  I give them names like "Tritium x 1" for a Tritium deposit that can support 1 mining rig.
 7. Use the drawn path to make sure you cover the entire location.
 
+Note:
+* While mining I would turn off `Record Path` to reduce memory usage.
+
 The location, center point, boundary radius, and all deposits are stored in the database and will be there if you ever return to this location.
 
 <img width="1102" height="1060" alt="image" src="https://github.com/user-attachments/assets/aae98de5-d8d6-437f-adb4-c8dd1e7ecad2" />
